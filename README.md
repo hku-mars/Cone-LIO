@@ -1,0 +1,89 @@
+<div align="center">
+  <h1>Cone-LIO</h1>
+  <h2>[Paper title]</h2>
+  <h3>[Venue] · [Status] [Year]</h3>
+  <p>[Authors in publication order]</p>
+  <p>
+    <a href="#highlights"><img src="./assets/cone-lio-mark.svg" width="62" height="62" alt="Cone-LIO highlights"></a>
+  </p>
+  <!-- Add each resource link when available. The local manuscript goes in ./paper/Cone-LIO.pdf. -->
+  <p>
+    <a href="#highlights"><img src="./assets/badge-project.svg" height="28" alt="Project overview"></a>
+    <img src="./assets/badge-paper.svg" height="28" alt="Paper PDF">
+    <img src="./assets/badge-ieee.svg" height="28" alt="IEEE Xplore">
+    <img src="./assets/badge-arxiv.svg" height="28" alt="arXiv preprint">
+    <img src="./assets/badge-youtube.svg" height="28" alt="YouTube video">
+    <img src="./assets/badge-bilibili.svg" height="28" alt="Bilibili video">
+  </p>
+</div>
+
+## Updates
+
+- **[Date]** — [Most recent update]
+- **[Date]** — [Previous update]
+- **[Date]** — [Initial announcement]
+
+## Source Code
+
+[Code availability and access instructions]
+
+## Highlights
+
+### [Method overview]
+
+[Problem and main idea]
+
+![System overview placeholder](./assets/overview-placeholder.svg)
+
+- **[Contribution 1]** [How it works]
+- **[Contribution 2]** [How it works]
+- **[Contribution 3]** [How it works]
+
+### [First result]
+
+[Experiment and key finding]
+
+![First result placeholder](./assets/result-placeholder.svg)
+
+### [Second result]
+
+[Experiment and key finding]
+
+![Second result placeholder](./assets/result-placeholder.svg)
+
+*[Comparison methods and panel labels]*
+
+### [Third result]
+
+[Experiment and key finding]
+
+![Third result placeholder](./assets/result-placeholder.svg)
+
+*[Figure caption]*
+
+### Demonstration
+
+![Video preview placeholder](./assets/demo-placeholder.svg)
+
+<!-- Link both the preview and the text to the same video. -->
+[Demonstration video link]
+
+## Dataset
+
+[Dataset availability and download links]
+
+[Sequences, sensors and ground truth]
+
+## Citation
+
+If you use Cone-LIO in your research, please cite the following paper.
+
+```bibtex
+@article{CITATION_KEY,
+  author  = {[Authors]},
+  title   = {[Paper title]},
+  journal = {[Journal]},
+  year    = {[Year]},
+  doi     = {[DOI]}
+}
+```

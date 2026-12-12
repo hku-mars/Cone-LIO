@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="28" viewBox="0 0 144 28" role="img">
+  <title>Project · Overview</title>
+  <rect width="144" height="28" rx="4" fill="#505358"/>
+  <path d="M73 0H140q4 0 4 4v20q0 4-4 4H73Z" fill="#163c55"/>
+  <g fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="5.5" y="6.5" width="16" height="15" rx="2"/><path d="M6 11h15m-11 4h3m-3 3h7"/>
+  </g>
+  <g font-family="Verdana,Arial,sans-serif" font-size="13" fill="white" text-anchor="middle">
+    <text x="46" y="18.5">Project</text>
+    <text x="108.5" y="18.5">Overview</text>
+  </g>
+</svg>

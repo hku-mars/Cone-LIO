@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="218" viewBox="0 0 1000 218" role="img">
+  <title>System overview placeholder</title>
+  <rect width="1000" height="218" rx="8" fill="#f4f7fa"/>
+  <g stroke="#8ba7b9" stroke-width="2.5" fill="none" stroke-linejoin="round">
+    <rect x="440" y="70" width="28" height="32" rx="4"/>
+    <rect x="486" y="70" width="28" height="32" rx="4"/>
+    <rect x="532" y="70" width="28" height="32" rx="4"/>
+    <path d="M468 86h18m28 0h18"/>
+  </g>
+  <text x="500" y="150" text-anchor="middle" fill="#496678" font-family="Arial,sans-serif" font-size="24">System overview</text>
+</svg>

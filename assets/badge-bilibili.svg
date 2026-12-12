@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="126" height="28" viewBox="0 0 126 28" role="img">
+  <title>Bilibili · Video</title>
+  <rect width="126" height="28" rx="4" fill="#505358"/>
+  <path d="M72 0H122q4 0 4 4v20q0 4-4 4H72Z" fill="#009dca"/>
+  <g fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="5.5" y="9" width="17" height="12.5" rx="3"/><path d="M9 5.5l3 3.5m7-3.5L16 9m-6 5v2.5m8-2.5v2.5"/>
+  </g>
+  <g font-family="Verdana,Arial,sans-serif" font-size="13" fill="white" text-anchor="middle">
+    <text x="45.5" y="18.5">Bilibili</text>
+    <text x="99" y="18.5">Video</text>
+  </g>
+</svg>

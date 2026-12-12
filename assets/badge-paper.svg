@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="28" viewBox="0 0 104 28" role="img">
+  <title>Paper · PDF</title>
+  <rect width="104" height="28" rx="4" fill="#505358"/>
+  <path d="M63 0H100q4 0 4 4v20q0 4-4 4H63Z" fill="#a33034"/>
+  <g fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8 5.5h8l4.5 4.5v12.5H8zM15.5 6v5H20M11 15h6m-6 3h4"/>
+  </g>
+  <g font-family="Verdana,Arial,sans-serif" font-size="13" fill="white" text-anchor="middle">
+    <text x="41" y="18.5">Paper</text>
+    <text x="83.5" y="18.5">PDF</text>
+  </g>
+</svg>
