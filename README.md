@@ -4,12 +4,13 @@
   <p>Yunfei Wan, Jianheng Liu, Chunran Zheng, Jiarong Lin<sup title="Co-corresponding author">✉︎</sup>, and Fu Zhang<sup title="Co-corresponding author">✉︎</sup></p>
   <!-- Add each resource link when available. The local manuscript goes in ./paper/Cone-LIO.pdf. -->
   <p>
-    <a href="#highlights"><img src="./assets/badge-project.svg" height="28" alt="Project overview"></a>
-    <img src="./assets/badge-paper.svg" height="28" alt="Paper PDF">
-    <a href="https://doi.org/10.1109/LRA.2026.3763496"><img src="./assets/badge-ieee.svg" height="28" alt="IEEE Xplore"></a>
-    <img src="./assets/badge-arxiv.svg" height="28" alt="arXiv preprint">
-    <img src="./assets/badge-youtube.svg" height="28" alt="YouTube video">
-    <img src="./assets/badge-bilibili.svg" height="28" alt="Bilibili video">
+    <a href="#highlights"><img src="./assets/badge-project.svg" height="24" alt="Project overview"></a>
+    <img src="./assets/badge-paper.svg" height="24" alt="Paper PDF">
+    <a href="https://doi.org/10.1109/LRA.2026.3763496"><img src="./assets/badge-ieee.svg" height="24" alt="IEEE Xplore"></a>
+    <img src="./assets/badge-arxiv.svg" height="24" alt="arXiv preprint">
+    <img src="./assets/badge-youtube.svg" height="24" alt="YouTube video">
+    <img src="./assets/badge-bilibili.svg" height="24" alt="Bilibili video">
+    <a href="https://github.com/hku-mars/Cone-LIO/tree/stats" title="README badge requests · See GitHub traffic statistics"><img src="https://hits.sh/github.com/hku-mars/Cone-LIO.svg?style=flat&amp;label=Views&amp;color=1F6FC0&amp;labelColor=505358&amp;logo=github" height="24" alt="README views"></a>
   </p>
 </div>
 
@@ -84,3 +85,9 @@ If you use Cone-LIO in your research, please cite the accepted manuscript.
   doi     = {10.1109/LRA.2026.3763496}
 }
 ```
+
+## Star History
+
+[![Cone-LIO stars over time](https://raw.githubusercontent.com/hku-mars/Cone-LIO/stats/stars.svg)](https://www.star-history.com/?repos=hku-mars%2FCone-LIO&type=date&legend=top-left)
+
+[Views and clones](https://github.com/hku-mars/Cone-LIO/tree/stats) · [Daily data](https://github.com/hku-mars/Cone-LIO/blob/stats/daily.csv)

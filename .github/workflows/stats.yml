@@ -1,0 +1,44 @@
+name: Repository statistics
+
+on:
+  schedule:
+    - cron: '37 23 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/stats.yml
+      - .github/stats.py
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repository-statistics
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.repository == 'hku-mars/Cone-LIO' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+      - name: Read the previous daily records
+        run: |
+          git fetch --no-tags --depth=1 origin refs/heads/stats
+          git worktree add --detach report FETCH_HEAD
+      - name: Collect public stars and authorized traffic totals
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          TRAFFIC_TOKEN: ${{ secrets.TRAFFIC_TOKEN }}
+        run: python3 .github/stats.py report
+      - name: Publish the statistics page
+        working-directory: report
+        run: |
+          git add -- README.md daily.csv stars.svg views.svg clones.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config --local user.name 'github-actions[bot]'
+          git config --local user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Update repository statistics for $(date -u +%F)"
+          git -C .. push origin "$(git rev-parse HEAD):refs/heads/stats"
