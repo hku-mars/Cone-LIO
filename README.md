@@ -10,7 +10,7 @@
   <p>
     <a href="#highlights"><img src="./assets/badge-project.svg" height="28" alt="Project overview"></a>
     <img src="./assets/badge-paper.svg" height="28" alt="Paper PDF">
-    <img src="./assets/badge-ieee.svg" height="28" alt="IEEE Xplore">
+    <a href="https://doi.org/10.1109/LRA.2026.3763496"><img src="./assets/badge-ieee.svg" height="28" alt="IEEE Xplore"></a>
     <img src="./assets/badge-arxiv.svg" height="28" alt="arXiv preprint">
     <img src="./assets/badge-youtube.svg" height="28" alt="YouTube video">
     <img src="./assets/badge-bilibili.svg" height="28" alt="Bilibili video">
@@ -76,14 +76,15 @@
 
 ## Citation
 
-If you use Cone-LIO in your research, please cite the following paper.
+If you use Cone-LIO in your research, please cite the accepted manuscript.
 
 ```bibtex
-@article{CITATION_KEY,
+@article{wan2026conelio,
   author  = {Wan, Yunfei and Liu, Jianheng and Zheng, Chunran and Lin, Jiarong and Zhang, Fu},
   title   = {{Cone-LIO}: Cone Casting for Dynamic Point Removal in {LiDAR}-Inertial Odometry in Urban Environments},
   journal = {IEEE Robotics and Automation Letters},
-  year    = {[Year]},
-  doi     = {[DOI]}
+  year    = {2026},
+  note    = {Accepted November 21, 2026},
+  doi     = {10.1109/LRA.2026.3763496}
 }
 ```
