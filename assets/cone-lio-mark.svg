@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="62" height="62" viewBox="0 0 62 62" role="img">
   <title>Cone-LIO</title>
   <rect width="62" height="62" rx="14" fill="#ECECEC"/>
-  <path d="M11 31 44 12a8 19 0 0 1 0 38Z" fill="#CC2B2B"/>
+  <path d="M11 31 44 12a8 19 0 0 1 0 38Z" fill="#FADFDF"/>
   <g fill="none" stroke-width="2" stroke-linecap="round">
     <path d="m44 12-33 19 33 19" stroke="#222222"/>
     <ellipse cx="44" cy="31" rx="8" ry="19" fill="#ECE7DB" stroke="#2A2A2A"/>
