@@ -26,16 +26,31 @@ def github(path="", token=""):
 
 def collect():
     token = os.getenv("GITHUB_TOKEN", "")
-    stats_token = os.getenv("TRAFFIC_TOKEN") or token
+    stats_token = os.getenv("TRAFFIC_TOKEN", "").strip()
     metadata = github(token=token)
+    if not stats_token:
+        print("::warning::TRAFFIC_TOKEN is missing. Set it under Actions repository secrets.")
+        return metadata, None
     try:
         traffic = {key: github(f"/traffic/{key}?per=day", stats_token)
                    for key in ("views", "clones")}
     except HTTPError as error:
         if error.code not in (401, 403, 404):
             raise
-        print(f"::warning::GitHub Traffic returned HTTP {error.code}. Check TRAFFIC_TOKEN "
-              "(Administration read for Cone-LIO). Existing traffic history is unchanged.")
+        # Classify GitHub's response without logging credentials or the response body.
+        message = error.read().lower()
+        if error.headers.get("X-RateLimit-Remaining") == "0" or b"rate limit" in message:
+            reason = "GitHub rate limit reached. Retry after the rate limit resets."
+        elif error.code == 401:
+            reason = "TRAFFIC_TOKEN is invalid or expired."
+        elif b"single sign-on" in message or b"saml" in message:
+            reason = "Organization single sign-on authorization is required."
+        elif b"personal access token" in message:
+            reason = ("GitHub denied the personal access token. Check organization approval, "
+                      "repository selection and Administration read permission.")
+        else:
+            reason = "Verify TRAFFIC_TOKEN access to Cone-LIO and Administration read permission."
+        print(f"::warning::GitHub Traffic returned HTTP {error.code}. {reason}")
         traffic = None
     return metadata, traffic
 
@@ -101,10 +116,12 @@ def chart(rows, key, label, color):
     def xpos(i):
         return 446 if not span else 82 + 728 * i / span
 
-    for i in sorted({round(span * n / min(5, max(1, span))) for n in range(6) if n <= span}):
+    intervals = min(5, span)
+    for n in range(intervals + 1):
+        i = round(span * n / max(intervals, 1))
         day = first + timedelta(days=i)
-        anchor = "end" if i and i == span else "middle"
-        svg.append(f'<text x="{xpos(i):.1f}" y="224" text-anchor="{anchor}">{day}</text>')
+        x = min(xpos(i), 792)
+        svg.append(f'<text x="{x:.1f}" y="224" text-anchor="middle">{day}</text>')
     path = []
     previous = None
     for day, count in points:
