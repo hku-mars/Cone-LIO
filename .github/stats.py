@@ -185,4 +185,8 @@ def publish(folder, today, metadata, traffic):
 
 
 if __name__ == "__main__":
-    publish(Path(sys.argv[1]), datetime.now(timezone.utc).date(), *collect())
+    metadata, traffic = collect()
+    publish(Path(sys.argv[1]), datetime.now(timezone.utc).date(), metadata, traffic)
+    if os.getenv("GITHUB_OUTPUT"):
+        with open(os.environ["GITHUB_OUTPUT"], "a") as output:
+            print(f"traffic_collected={str(traffic is not None).lower()}", file=output)

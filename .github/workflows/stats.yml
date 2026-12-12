@@ -29,6 +29,7 @@ jobs:
           git fetch --no-tags --depth=1 origin refs/heads/stats
           git worktree add --detach report FETCH_HEAD
       - name: Collect public stars and authorized traffic totals
+        id: collect
         env:
           GITHUB_TOKEN: ${{ github.token }}
           TRAFFIC_TOKEN: ${{ secrets.TRAFFIC_TOKEN }}
@@ -42,3 +43,8 @@ jobs:
           git config --local user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m "Update repository statistics for $(date -u +%F)"
           git -C .. push origin "$(git rev-parse HEAD):refs/heads/stats"
+      - name: Check that both traffic reports were collected
+        if: steps.collect.outputs.traffic_collected != 'true'
+        run: |
+          echo "::error::Only stars were refreshed. See the traffic warning in the collection step."
+          exit 1
