@@ -1,11 +1,7 @@
 <div align="center">
-  <h1>Cone-LIO</h1>
-  <h2>Cone-LIO: Cone Casting for Dynamic Point Removal in LiDAR-Inertial Odometry in Urban Environments</h2>
+  <h1><a href="#highlights"><img src="./assets/cone-lio-mark.svg" width="34" height="34" align="middle" alt="Highlights"></a>&nbsp;Cone-LIO: Cone Casting for Dynamic Point Removal in LiDAR-Inertial Odometry in Urban Environments</h1>
   <h3>IEEE Robotics and Automation Letters (RA-L) · Accepted 2026</h3>
   <p>Yunfei Wan, Jianheng Liu, Chunran Zheng, Jiarong Lin, and Fu Zhang</p>
-  <p>
-    <a href="#highlights"><img src="./assets/cone-lio-mark.svg" width="62" height="62" alt="Cone-LIO highlights"></a>
-  </p>
   <!-- Add each resource link when available. The local manuscript goes in ./paper/Cone-LIO.pdf. -->
   <p>
     <a href="#highlights"><img src="./assets/badge-project.svg" height="28" alt="Project overview"></a>
