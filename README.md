@@ -1,8 +1,8 @@
 <div align="center">
   <h1>Cone-LIO</h1>
-  <h2>[Paper title]</h2>
-  <h3>[Venue] · [Status] [Year]</h3>
-  <p>[Authors in publication order]</p>
+  <h2>Cone-LIO: Cone Casting for Dynamic Point Removal in LiDAR-Inertial Odometry in Urban Environments</h2>
+  <h3>IEEE Robotics and Automation Letters (RA-L) · Accepted 2026</h3>
+  <p>Yunfei Wan, Jianheng Liu, Chunran Zheng, Jiarong Lin, and Fu Zhang</p>
   <p>
     <a href="#highlights"><img src="./assets/cone-lio-mark.svg" width="62" height="62" alt="Cone-LIO highlights"></a>
   </p>
@@ -21,7 +21,7 @@
 
 - **[Date]** — [Most recent update]
 - **[Date]** — [Previous update]
-- **[Date]** — [Initial announcement]
+- **Nov. 21, 2026** — Our paper was accepted by *IEEE Robotics and Automation Letters* (RA-L).
 
 ## Source Code
 
@@ -80,9 +80,9 @@ If you use Cone-LIO in your research, please cite the following paper.
 
 ```bibtex
 @article{CITATION_KEY,
-  author  = {[Authors]},
-  title   = {[Paper title]},
-  journal = {[Journal]},
+  author  = {Wan, Yunfei and Liu, Jianheng and Zheng, Chunran and Lin, Jiarong and Zhang, Fu},
+  title   = {{Cone-LIO}: Cone Casting for Dynamic Point Removal in {LiDAR}-Inertial Odometry in Urban Environments},
+  journal = {IEEE Robotics and Automation Letters},
   year    = {[Year]},
   doi     = {[DOI]}
 }
