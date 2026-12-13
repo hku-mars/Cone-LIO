@@ -71,13 +71,26 @@ def update(rows, today, metadata, traffic):
             row = rows.setdefault(start + timedelta(days=i), {})
             row.setdefault(key, 0)
             row.setdefault(unique, 0)
+        padding = []
         for item in report[key]:
             day = date.fromisoformat(item["timestamp"][:10])
-            if not created <= day <= today or not 0 <= item["uniques"] <= item["count"]:
-                raise ValueError(f"Invalid {key} bucket")
+            count, uniques = item["count"], item["uniques"]
+            in_range = created <= day <= today
+            # A new repository can have zero-filled days outside its lifetime.
+            if not in_range and count == uniques == 0:
+                padding.append(day)
+                continue
+            if not in_range or not 0 <= uniques <= count:
+                message = (f"Invalid {key} bucket for {day} (count={count}, uniques={uniques}, "
+                           f"expected dates {created} through {today})")
+                print(f"::error::{message}")
+                raise ValueError(message)
             row = rows.setdefault(day, {})
             if day >= start or key not in row:
-                row[key], row[unique] = item["count"], item["uniques"]
+                row[key], row[unique] = count, uniques
+        if padding:
+            print(f"::notice::Ignored {len(padding)} empty {key} buckets from {min(padding)} "
+                  f"to {max(padding)} outside the repository date range.")
 
 
 def chart(rows, key, label, color):
