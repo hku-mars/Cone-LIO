@@ -4,7 +4,7 @@
 
 The README badge counts image requests. The charts below use GitHub repository data.
 
-Traffic recorded on **2 UTC days** from **2026-12-12** to **2026-12-13**. The latest day may be incomplete. Blank entries indicate unavailable data.
+Traffic recorded on **3 UTC days** from **2026-12-12** to **2026-12-14**. The latest day may be incomplete. Blank entries indicate unavailable data.
 
 ![GitHub stars](stars.svg)
 
@@ -16,8 +16,9 @@ Traffic recorded on **2 UTC days** from **2026-12-12** to **2026-12-13**. The la
 
 | Date (UTC) | Views | Unique visitors | Clones | Unique cloners |
 | --- | ---: | ---: | ---: | ---: |
-| 2026-12-13 | 0 | 0 | 0 | 0 |
-| 2026-12-12 | 0 | 0 | 0 | 0 |
+| 2026-12-14 | 0 | 0 | 0 | 0 |
+| 2026-12-13 | 47 | 9 | 46 | 28 |
+| 2026-12-12 | 46 | 6 | 80 | 37 |
 
 Visitors and cloners are deduplicated within each day. A returning visitor can appear on multiple days.
 
