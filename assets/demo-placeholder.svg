@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="276" viewBox="0 0 1000 276" role="img">
-  <title>Demonstration video placeholder</title>
-  <rect width="1000" height="276" rx="8" fill="#edf3f7"/>
-  <path d="M476 82h48a8 8 0 0 1 8 8v32a8 8 0 0 1-8 8h-48a8 8 0 0 1-8-8V90a8 8 0 0 1 8-8Z" stroke="#8ba7b9" stroke-width="2.5" fill="none"/>
-  <path d="M493 94v24l20-12Z" fill="#8ba7b9"/>
-  <text x="500" y="182" text-anchor="middle" fill="#496678" font-family="Arial,sans-serif" font-size="24">Video preview</text>
-</svg>
