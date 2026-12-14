@@ -7,6 +7,8 @@
   </p>
 </div>
 
+https://github.com/user-attachments/assets/d1f1ff9d-0b83-40dc-9fc4-8552a7d8a6bc
+
 ## Updates
 
 - **Nov. 21, 2026** — Our paper was accepted by *IEEE Robotics and Automation Letters* (RA-L).
