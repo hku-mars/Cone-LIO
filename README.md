@@ -3,6 +3,7 @@
   <h3>IEEE Robotics and Automation Letters (RA-L) · Accepted 2026</h3>
   <p><a href="https://wanyunfeialex.github.io/">Yunfei Wan</a>, <a href="https://github.com/jianhengLiu">Jianheng Liu</a>, <a href="https://zhengchunran.com/">Chunran Zheng</a>, <a href="https://github.com/ziv-lin">Jiarong Lin</a><sup title="Co-corresponding author">✉︎</sup>, and <a href="https://mars.hku.hk/people.html">Fu Zhang</a><sup title="Co-corresponding author">✉︎</sup></p>
   <p>
+    <a href="./paper/Cone-LIO.pdf" title="Cone-LIO accepted manuscript"><img src="./assets/badge-paper.svg" height="24" alt="Paper PDF"></a>
     <a href="https://github.com/hku-mars/Cone-LIO/tree/stats" title="README badge requests · See GitHub traffic statistics"><img src="https://hits.sh/github.com/hku-mars/Cone-LIO.svg?style=flat&amp;label=Views&amp;color=1F6FC0&amp;labelColor=505358&amp;logo=github" height="24" alt="README views"></a>
   </p>
 </div>
